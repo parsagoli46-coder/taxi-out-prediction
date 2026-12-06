@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn>=1.3
+xgboost>=2.0
+keras>=3.0
+tensorflow
+datasets
+jupyter
